@@ -1,0 +1,15 @@
+{
+  "peliculas": 750,
+  "html_fichas": 750,
+  "filas_desde_html": 750,
+  "filas_desde_api": 0,
+  "enlaces_similares_html": 10,
+  "similares_seguidos_html": 10,
+  "enlaces_genero_html": 1789,
+  "paginas_genero_html": 1,
+  "errores_html": 0,
+  "cumple_html": true,
+  "fichas_revisadas_para_similares": 1,
+  "html_recomendaciones_revisados": 1,
+  "candidatos_en_html_recomendaciones": 20
+}

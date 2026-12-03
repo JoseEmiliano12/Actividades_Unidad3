@@ -1,0 +1,39 @@
+-Perceptron 
+-n . d / rf        clasificacion 
+                agrupacion / clustering
+-K-nn - ALgoritmo_Lazy(Flojo) 
+
+
+como trabaja k-nn
+
+*suponemos que tenemos una nube de datos* 
+
+y entonces lo que hago es proporcionar un elemento desconocido como decide el algoritmo que tipo de clase es por los k vecinos mas cercanos por decir yo puedo decidir un k=3 o un k=5 entonces tengo que ver la distancia de mis vecinos mas cercano entonces cada uno fue diferente entonces normal mente seleccionariamos solamente el vecino 5 que seria el mas cercano entonces en este caso por lo menos ya elimene uno 
+
+como sabemos que estos 3 son los mas cercanos  
+una computadora calcula la distancia de todos los elementos y despues ordenar de menos a mayor y quedarme con el 5 existen dos metodos de distancia 
+
+mangatan y cluriana 
+
+que es 
+
+raiz de todo x(x1 -x2)elevada al cuadrado + (y-y2)2 
+
+mas o menos quedaria mi algoritmo 
+
+input: x, y, k
+output: y gorrito 
+Paso uno
+    Inicio
+  Paso 1: Calcula ∀x_i∈X calcula la d(x̂, x_i)
+    2. Ordena de menor a mayor las distancias
+    3. seleccionamos las k menores
+    4. con voto mayoritario calculamos y gorrito       
+
+
+
+
+x = caracteristicas
+y = a las etiquetas
+
+utilizar make_blobs  atra ves de siski leer geere conjunto de pruebas con datos artificiales hhj r
